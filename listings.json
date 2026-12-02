@@ -1,18 +1,106 @@
 {
-  "generatedAt": "2026-11-26T21:32:36.544Z",
+  "generatedAt": "2026-12-02T10:54:19.933Z",
   "sourceUrl": "https://expquebec.com/en/brokers/jiajia-yu/",
   "limit": null,
   "listings": [
     {
-      "id": "15377722",
+      "id": "21709516",
       "status": "For Sale",
-      "price": "$460,000",
-      "address": "#1628 1518 Rue Sherbrooke O.",
-      "location": "Ville-Marie, Montréal",
-      "beds": 1,
+      "price": "$659,900",
+      "address": "178 Route St-Denys-Garneau",
+      "location": "Sainte-Catherine-de-la-Jacques-Cartier, Capitale-Nationale",
+      "beds": 3,
       "bathrooms": 1,
-      "image": "https://realestate.marketingwebsites.ca/property-images/15377722/15377722-01.jpg",
-      "url": "https://expquebec.com/en/properties/mls/15377722"
+      "image": "https://realestate.marketingwebsites.ca/property-images/21709516/21709516-01.jpg",
+      "url": "https://expquebec.com/en/properties/mls/21709516"
+    },
+    {
+      "id": "26991451",
+      "status": "For Sale",
+      "price": "$419,900",
+      "address": "319 Rue Gauthier",
+      "location": "Gatineau, Outaouais",
+      "beds": 4,
+      "bathrooms": 2,
+      "image": "https://realestate.marketingwebsites.ca/property-images/26991451/26991451-01.jpg",
+      "url": "https://expquebec.com/en/properties/mls/26991451"
+    },
+    {
+      "id": "25362874",
+      "status": "For Sale",
+      "price": "$239,900",
+      "address": "#6 115 Av. des Jonquilles",
+      "location": "Hull, Outaouais",
+      "beds": 2,
+      "bathrooms": 1,
+      "image": "https://realestate.marketingwebsites.ca/property-images/25362874/25362874-01.jpg",
+      "url": "https://expquebec.com/en/properties/mls/25362874"
+    },
+    {
+      "id": "16562028",
+      "status": "For Sale",
+      "price": "$429,900",
+      "address": "431 Rue de Castillon",
+      "location": "Masson-Angers, Outaouais",
+      "beds": 3,
+      "bathrooms": 2,
+      "image": "https://realestate.marketingwebsites.ca/property-images/16562028/16562028-01.jpg",
+      "url": "https://expquebec.com/en/properties/mls/16562028"
+    },
+    {
+      "id": "13593623",
+      "status": "For Sale",
+      "price": "$389,000",
+      "address": "6542 Rue du Dom-Pérignon",
+      "location": "La Haute-Saint-Charles, Capitale-Nationale",
+      "beds": 3,
+      "bathrooms": 1,
+      "image": "https://realestate.marketingwebsites.ca/property-images/13593623/13593623-01.jpg",
+      "url": "https://expquebec.com/en/properties/mls/13593623"
+    },
+    {
+      "id": "14569198",
+      "status": "For Sale",
+      "price": "$699,900",
+      "address": "98 Rue du Lac-des-Sittelles",
+      "location": "Austin, Estrie",
+      "beds": 4,
+      "bathrooms": 1,
+      "image": "https://realestate.marketingwebsites.ca/property-images/14569198/14569198-01.jpg",
+      "url": "https://expquebec.com/en/properties/mls/14569198"
+    },
+    {
+      "id": "24702542",
+      "status": "For Sale",
+      "price": "$339,900",
+      "address": "1209 Boul. du Loiret",
+      "location": "Charlesbourg, Capitale-Nationale",
+      "beds": 2,
+      "bathrooms": 1,
+      "image": "https://realestate.marketingwebsites.ca/property-images/24702542/24702542-01.jpg",
+      "url": "https://expquebec.com/en/properties/mls/24702542"
+    },
+    {
+      "id": "16843867",
+      "status": "For Lease",
+      "price": "$2,100/M",
+      "address": "464A 87e Avenue",
+      "location": "Chomedey, Laval",
+      "beds": 3,
+      "bathrooms": 1,
+      "image": "https://realestate.marketingwebsites.ca/property-images/16843867/16843867-01.jpg",
+      "url": "https://expquebec.com/en/properties/mls/16843867"
+    },
+    {
+      "id": "10771502",
+      "status": "For Sale",
+      "price": "$649,900",
+      "address": "1530 Av. de la Montagne E.",
+      "location": "La Haute-Saint-Charles, Capitale-Nationale",
+      "beds": 13,
+      "bathrooms": 1,
+      "image": "https://realestate.marketingwebsites.ca/property-images/10771502/10771502-01.jpg",
+      "url": "https://expquebec.com/en/properties/mls/10771502"
     }
   ]
 }
